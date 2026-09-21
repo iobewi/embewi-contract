@@ -2,6 +2,17 @@
 
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/).
 
+## [Non publié]
+
+### Ajouté
+
+- `docs/temps-reel-natif.md` : temps réel natif et limites du hard
+  real-time (workload natif à 1 kHz et 10 kHz cohabitant avec le
+  control-plane sur ESP32-C3, causes de gigue identifiées, règle
+  d'architecture : hard-RT dédié, soft/firm-RT autorisé sur le MCU Embewi).
+  Documentation transverse d'architecture, pas une modification du contrat
+  `v1alpha1`.
+
 ## [1.0.0] - 2026-07-28
 
 Première version publique du contrat Core↔Agent (`embewi-contract-v2.md`),

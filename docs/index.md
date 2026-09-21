@@ -18,6 +18,15 @@ Kubernetes. Le système est fait de deux composants qui communiquent via un
 Contrat Core ↔ Agent <embewi-contract-v2>
 ```
 
+## Architecture
+
+```{toctree}
+:maxdepth: 1
+:caption: Architecture
+
+Temps réel natif et hard real-time <temps-reel-natif>
+```
+
 ## Liaison Core ↔ Agent
 
 ```{toctree}
